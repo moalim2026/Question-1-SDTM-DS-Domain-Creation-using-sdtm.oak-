@@ -1,0 +1,416 @@
+
+R version 4.4.0 (2024-04-24 ucrt) -- "Puppy Cup"
+Copyright (C) 2024 The R Foundation for Statistical Computing
+Platform: x86_64-w64-mingw32/x64
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+[Workspace loaded from ~/.RData]
+
+> #Question 1: SDTM DS Domain Creation using {sdtm.oak} 
+> 
+> install.packages("random.cdisc.data")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/random.cdisc.data_0.3.16.zip'
+Content type 'application/zip' length 4833767 bytes (4.6 MB)
+downloaded 4.6 MB
+
+package ‘random.cdisc.data’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> install.packages("rtables")      # only if not yet installed
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/rtables_0.6.15.zip'
+Content type 'application/zip' length 3736050 bytes (3.6 MB)
+downloaded 3.6 MB
+
+package ‘rtables’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> install.packages("magrittr")     # for %>%
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/magrittr_2.0.4.zip'
+Content type 'application/zip' length 228883 bytes (223 KB)
+downloaded 223 KB
+
+package ‘magrittr’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> install.packages("sdtm.oak")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/sdtm.oak_0.2.0.zip'
+Content type 'application/zip' length 1772900 bytes (1.7 MB)
+downloaded 1.7 MB
+
+package ‘sdtm.oak’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> 
+> install.packages("pharmaverseraw")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/pharmaverseraw_0.1.1.zip'
+Content type 'application/zip' length 260857 bytes (254 KB)
+downloaded 254 KB
+
+package ‘pharmaverseraw’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> 
+> install.packages("remotes")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/remotes_2.5.0.zip'
+Content type 'application/zip' length 436163 bytes (425 KB)
+downloaded 425 KB
+
+package ‘remotes’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> 
+> library(rtables)
+Loading required package: formatters
+
+Attaching package: ‘formatters’
+
+The following object is masked from ‘package:base’:
+
+    %||%
+
+Loading required package: magrittr
+
+Attaching package: ‘rtables’
+
+The following object is masked from ‘package:utils’:
+
+    str
+
+Warning messages:
+1: package ‘rtables’ was built under R version 4.4.3 
+2: package ‘formatters’ was built under R version 4.4.3 
+3: package ‘magrittr’ was built under R version 4.4.3 
+> library(tibble)
+Warning message:
+package ‘tibble’ was built under R version 4.4.3 
+> library(dplyr)
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+> library(magrittr)   # simplest for the pipe
+> library(sdtm.oak)
+Warning message:
+package ‘sdtm.oak’ was built under R version 4.4.3 
+> dm <- pharmaversesdtm::dm
+> 
+> raw_ds <- pharmaverseraw::ds_raw
+> 
+> study_ct <-  
++   data.frame( 
++     stringsAsFactors = FALSE,
++     codelist_code = c("C66727","C66727", 
++                       "C66727","C66727","C66727","C66727","C66727","C66727", 
++                       "C66727","C66727"), 
++     term_code = c("C41331","C25250", 
++                   "C28554","C48226","C48227","C48250","C142185","C49628", 
++                   "C49632","C49634"), 
++     term_value = c("ADVERSE EVENT", 
++                    "COMPLETED","DEATH","LACK OF EFFICACY","LOST TO FOLLOW-UP", 
++                    "PHYSICIAN DECISION","PROTOCOL VIOLATION", 
++                    "SCREEN FAILURE","STUDY TERMINATED BY SPONSOR", 
++                    "WITHDRAWAL BY SUBJECT"), 
++     collected_value = c("Adverse Event", 
++                         "Complete","Dead","Lack of Efficacy","Lost To Follow-Up", 
++                         "Physician Decision","Protocol Violation", 
++                         "Trial Screen Failure","Study Terminated By Sponsor", 
++                         "Withdrawal by Subject"), 
++     term_preferred_term = c("AE","Completed","Died", 
++                             NA,NA,NA,"Violation", 
++                             "Failure to Meet Inclusion/Exclusion Criteria",NA,"Dropout"), 
++     term_synonyms = c("ADVERSE EVENT", 
++                       "COMPLETE","Death",NA,NA,NA,NA,NA,NA, 
++                       "Discontinued Participation") 
++   ) 
+> 
+> # Create oak_id_vars
+> ds_data <- raw_ds %>%
++   generate_oak_id_vars(
++     pat_var = "PATNUM",
++     raw_src = "raw_ds"
++   )
+> 
+> ds <-
++   # Map topic variable
++   assign_no_ct(
++     raw_dat = ds_data,
++     raw_var = "IT.DSTERM",
++     tgt_var = "DSTERM"
++   )
+> 
+> # Map rest of variables 
+> ds <- ds %>%
++   # Map DSDECOD
++   assign_no_ct(
++     raw_dat = ds_data,
++     raw_var = "IT.DSDECOD",
++     tgt_var = "DSDECOD",
++     id_vars = oak_id_vars()
++   )
+> 
+> ds <- ds %>%
++   mutate(
++     DSCAT = case_when(
++       DSDECOD == "Randomized" ~ "PROTOCOL MILESTONE",  # Map to PROTOCOL MILESTONE
++       TRUE ~ "DISPOSITION EVENT"                       # Otherwise map to DISPOSITION EVENT
++     )
++   )
+> 
+> 
+> raw_ds %>%
++   count(INSTANCE)
+# A tibble: 19 × 2
+   INSTANCE              n
+   <chr>             <int>
+ 1 Ambul Ecg Removal     4
+ 2 Baseline            254
+ 3 Retrieval            37
+ 4 Screening 1          57
+ 5 Unscheduled 1.1       2
+ 6 Unscheduled 13.1      1
+ 7 Unscheduled 4.1       1
+ 8 Unscheduled 5.1       1
+ 9 Unscheduled 6.1       1
+10 Unscheduled 8.2       2
+11 Week 12              51
+12 Week 16              33
+13 Week 2               46
+14 Week 20              27
+15 Week 24              14
+16 Week 26             219
+17 Week 4               27
+18 Week 6               42
+19 Week 8               31
+> 
+> 
+> # Map VISIT from INSTANCE using assign_ct
+> ds <- ds %>%
++   # Map VISIT
++   assign_no_ct(
++     raw_dat = ds_data,
++     raw_var = "INSTANCE",
++     tgt_var = "VISIT",
++     id_vars = oak_id_vars()
++   )
+> 
+> library(dplyr)
+> 
+> # Create a mapping data frame
+> visit_mapping <- data.frame(
++   VISIT = c("Baseline", "Screening 1", "Unscheduled 1.1", "Unscheduled 4.1", 
++                "Unscheduled 5.1", "Unscheduled 6.1", "Unscheduled 8.2", 
++                "Ambul Ecg Removal", "Week 2", "Week 4", "Week 6", 
++                "Week 8", "Week 12", "Week 16", "Week 20", "Week 24", 
++                "Week 26", "Unscheduled 13.1"),
++   VISITNUM = c(1, 2, 8, 5, 6, 7, 9, 0, 3, 4, 10, 
++                11, 12, 13, 14, 15, 16, 17)
++ )
+> 
+> ds <- ds %>%
++   left_join(visit_mapping, by = "VISIT")
+> 
+> # View the updated data frame
+> #print(ds)
+> 
+> 
+> #assign datetime
+> ds <- ds %>%
++   # Map DSDTC. This function calls create_iso8601
++   assign_datetime(
++     raw_dat = ds_data,
++     raw_var = c("DSDTCOL", "DSTMCOL"),
++     tgt_var = "DSDTC",
++     raw_fmt = c(list(c("d-m-y", "dd mmm yyyy")), "H:M"),
++     raw_unk = c("UN", "UNK"),
++     id_vars = oak_id_vars()
++   )
+> 
+> #assign datetime
+> ds <- ds %>%
++   # Map DSDTC. This function calls create_iso8601
++   assign_datetime(
++     raw_dat = ds_data,
++     raw_var = c("IT.DSSTDAT"),
++     tgt_var = "DSSTDTC",
++     raw_fmt = c(list(c("d-m-y", "dd mmm yyyy"))),
++     raw_unk = c("UN", "UNK"),
++     id_vars = oak_id_vars()
++   )
+> 
+> 
+> ds <- ds %>%
++   dplyr::mutate(
++     STUDYID = 'CDISCPILOT01',
++     DOMAIN = "DS",
++     USUBJID = paste0('CDISCPILOT01', "-", .data$patient_number)
++   
++ ) %>%
++   derive_seq(
++     tgt_var = "DSSEQ",
++     rec_vars = c("USUBJID", "DSTERM")
++ 
++   ) %>%
++   derive_study_day(
++     sdtm_in = .,
++     dm_domain = dm,
++     tgdt = "DSSTDTC",
++     refdt = "RFXSTDTC",
++     study_day_var = "DSSTDY"
++   ) %>%
++ 
++ select(
++   "STUDYID", "DOMAIN", "USUBJID", "DSSEQ", "DSTERM", "DSDECOD", "DSCAT", "VISITNUM", "VISIT", "DSDTC", 
++   "DSSTDTC", "DSSTDY"
++ )
+> 
+> save(ds, file = "C:\\Users\\ja-mo\\OneDrive\\Desktop\\R programming\\Data\\sdtm_ds.RData")
+> 
+> install.packages("writexl") 
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/ja-mo/AppData/Local/R/win-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.4/writexl_1.5.4.zip'
+Content type 'application/zip' length 204259 bytes (199 KB)
+downloaded 199 KB
+
+package ‘writexl’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\ja-mo\AppData\Local\Temp\Rtmp00UEwy\downloaded_packages
+> 
+> # Load the package
+> library(writexl)
+Warning message:
+package ‘writexl’ was built under R version 4.4.3 
+> 
+> # Save as Excel
+> write_xlsx(ds, path = "C:\\Users\\ja-mo\\OneDrive\\Desktop\\R programming\\Data\\question 1 SDTM DS\\sdtmds.xlsx")
+> 
+> # Set path for the log file
+> log_file <- "C:\\Users\\ja-mo\\OneDrive\\Desktop\\R programming\\Data\\sdtm.ds.xlsx" 
+> 
+> # Start capturing console output
+> sink(log_file, split = TRUE)   # split=TRUE also keeps showing in console
+> 
+> ## Run the commands you want logged
+> summary(ds)
+   STUDYID             DOMAIN            USUBJID              DSSEQ          DSTERM         
+ Length:850         Length:850         Length:850         Min.   :1.000   Length:850        
+ Class :character   Class :character   Class :character   1st Qu.:1.000   Class :character  
+ Mode  :character   Mode  :character   Mode  :character   Median :2.000   Mode  :character  
+                                                          Mean   :2.024                     
+                                                          3rd Qu.:3.000                     
+                                                          Max.   :4.000                     
+                                                                                            
+   DSDECOD             DSCAT              VISITNUM        VISIT              DSDTC          
+ Length:850         Length:850         Min.   : 0.00   Length:850         Length:850        
+ Class :character   Class :character   1st Qu.: 1.00   Class :character   Class :iso8601    
+ Mode  :character   Mode  :character   Median :10.00   Mode  :character   Mode  :character  
+                                       Mean   : 8.09                                        
+                                       3rd Qu.:16.00                                        
+                                       Max.   :17.00                                        
+                                       NA's   :37                                           
+    DSSTDTC               DSSTDY   
+ Min.   :2012-01-09   Min.   : NA  
+ 1st Qu.:2013-03-06   1st Qu.: NA  
+ Median :2013-08-01   Median : NA  
+ Mean   :2013-08-24   Mean   :NaN  
+ 3rd Qu.:2014-01-10   3rd Qu.: NA  
+ Max.   :2015-05-03   Max.   : NA  
+ NA's   :521          NA's   :850  
+> sessionInfo()
+R version 4.4.0 (2024-04-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26100)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8 LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] writexl_1.5.4     sdtm.oak_0.2.0    dplyr_1.2.0       tibble_3.3.1      rtables_0.6.15   
+[6] magrittr_2.0.4    formatters_0.5.12
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.4.0        tidyselect_1.2.1      xml2_1.3.6            stringr_1.5.1        
+ [5] assertthat_0.2.1      tidyr_1.3.1           pharmaverseraw_0.1.1  fastmap_1.2.0        
+ [9] R6_2.5.1              generics_0.1.3        admiraldev_1.4.0      knitr_1.46           
+[13] backports_1.5.0       checkmate_2.3.4       lubridate_1.9.3       pillar_1.9.0         
+[17] rlang_1.1.7           utf8_1.2.4            stringi_1.8.4         roxygen2_7.3.3       
+[21] xfun_0.44             pharmaversesdtm_1.4.0 timechange_0.3.0      cli_3.6.2            
+[25] withr_3.0.0           digest_0.6.35         grid_4.4.0            rstudioapi_0.16.0    
+[29] lifecycle_1.0.5       vctrs_0.7.1           glue_1.7.0            fansi_1.0.6          
+[33] purrr_1.0.2           tools_4.4.0           pkgconfig_2.0.3       htmltools_0.5.8.1    
+> 
+> # Stop capturing
+> sink()
